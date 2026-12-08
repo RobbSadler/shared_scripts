@@ -1,0 +1,8 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Classes\*\shell\MakeWav]
+@="Make WAV File"
+"MultiSelectModel"="Player"
+
+[HKEY_CURRENT_USER\Software\Classes\*\shell\MakeWav\command]
+@="powershell.exe -NoProfile -NoExit -ExecutionPolicy Bypass -File \"E:\\git\\shared_scripts\\Make-Wav.ps1\" \"%1\""
